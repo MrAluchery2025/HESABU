@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and runtime files
+*.sqlite
+*.sqlite3
+*.db
+
+# Build and cache files
+coverage/
+.vite/
+.cache/
+
+# Local project backups
+backups/
+
+# Application backup files
+src/*.backup
+src/*.backup-*
+src/*.before-*
+src/*.encoding-backup*
+src/*.pre-*
+src/*.reports-backup
+src/*.suppliers-backup
